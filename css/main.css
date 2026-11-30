@@ -19,6 +19,7 @@ a {
 /* шапка сайта */
 
 .bar-inner {
+    letter-spacing: 1%;
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -55,6 +56,7 @@ a {
     gap: 40px; /* Расстояние между пунктами меню */
     list-style: none;
     font-weight: 300;
+    letter-spacing: 9%;
 }
 
 .nav-list a {
@@ -72,8 +74,7 @@ a {
 
 .header-actions {
     display: flex;
-    gap: 25px;
-    align-items: center;
+    gap: 20px;
 }
 
 .hero {
@@ -115,6 +116,7 @@ a {
     font-weight: 200;
     bottom: 542px;
     left: 284px;
+    letter-spacing: 6%;
 }
 
 /* Раздел преимуществ */
@@ -131,55 +133,63 @@ a {
 
 .delivery-title {
     margin-left: 38px;
+    letter-spacing: 6%;
 }
 
 .delivery-subtitle {
     margin-left: 38px;
-    width: 350px;
+    width: 327px;
     font-size: 21px;
     margin-top: 5px;
+    letter-spacing: 1%;
 }
 
 .text-guarantee {
     font-size: 22px;
-    margin-right: 45px;
+    margin: 0 30px;
     width: 327px;
 }
 
 .guar-title {
     margin-left: 38px;
+    letter-spacing: 6%;
 }
 
 .guar-subtitle{
     font-size: 21px;
     margin-top: 5px;
     margin-left: 39px;
-    width: 350px;
+    width: 298px;
+    letter-spacing: 1%;
 }
 
 .text-offers {
     font-size: 22px;
-    margin-right: 65px;
+    margin: 0 30px;
     width: 327px;
 }
 
 .offer-title {
     margin-left: 38px;
+    letter-spacing: 6%;
 }
 
 .offer-subtitle{
     font-size: 21px;
     margin-top: 5px;
     margin-left: 39px;
-    width: 350px;
+    width: 327px;
+    letter-spacing: 1%;
 }
 
 .text-payment {
+    margin: 0 40px;
     font-size: 22px;
     width: 327px;
 }
 
 .pay-title {
+    letter-spacing: 6%;
     margin-left: 38px;
 }
 
@@ -187,7 +197,8 @@ a {
     font-size: 21px;
     margin-top: 5px;
     margin-left: 39px;
-    width: 350px;
+    width: 327px;
+    letter-spacing: 1%;
 }
 
 .basket-cl {
@@ -226,12 +237,13 @@ a {
     gap: 20px;
     font-size: 21px;
     font-weight: 300;
+    letter-spacing: 1%;
 }
 
 .categories-title {
+    letter-spacing: 4%;
     font-size: 30px;
     font-weight: 200;
-    padding-right: 14px;
 }
 
 /* Более компактный код для карточек */
@@ -248,15 +260,14 @@ a {
     cursor: pointer; /* Чтобы было понятно, что это кликабельно */
 }
 
-
 .selling {
     margin: 140px 190px;
 }
 
 .selling-title {
+    letter-spacing: 5%;
     font-size: 30px;
     font-weight: 200;
-    padding-right: 20px;
 }
 
 .selling-inner {
@@ -265,6 +276,7 @@ a {
     gap: 20px;
     font-size: 21px;
     font-weight: 300;
+    letter-spacing: 1%;
 }
 
 .selling-card {
@@ -294,7 +306,7 @@ a {
 .sale-image {
     position: absolute;
     left: 258px;
-    margin-top: 140px;
+    margin: 140px 0;
     width: 676px;
     height: 504px;
 }
@@ -307,8 +319,66 @@ a {
     height: 128px;
     margin-left: 1140px;
     margin-top: 215px;
+    letter-spacing: 6%;
 }
 
+/* Блок отзывов */
+.review {
+    margin: 140px 190px;
+}
+
+.review-title {
+    letter-spacing: 5%;
+    font-size: 30px;
+    font-weight: 200;
+
+}
+
+.rating-inner {
+    letter-spacing: 1%;
+    display: flex;
+    gap: 20px;
+}
+
+.rating-block {
+    display: block;
+    border: 2px solid #E0E0E0;
+    font-weight: 200;
+    border-radius: 10px;
+    margin-top: 36px;
+    width: 500px;
+    height: 317px;
+}
+
+.rating-text {
+    display: flex;
+    width: 500px;
+    height: 156px;
+    font-size: 21px;
+    padding: 40px;
+}
+
+.rating-name {
+    position: absolute;
+    font-size: 21px;
+    font-weight: 400;
+    margin-left: 40px;
+    margin-top: 9px;
+}
+
+.rating {
+    display: flex;
+    gap: 6px; /* расстояние между звёздами */
+    align-items: center;
+    margin-left: 40px;
+    margin-top: 70px;
+}
+
+.star {
+    width: 16px;
+    height: 16px;
+    display: block; /* убирает лишние отступы у img */
+}
 
 
 
