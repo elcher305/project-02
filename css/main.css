@@ -368,7 +368,7 @@ a {
 
 .rating {
     display: flex;
-    gap: 6px; /* расстояние между звёздами */
+    gap: 6px;
     align-items: center;
     margin-left: 40px;
     margin-top: 70px;
@@ -380,5 +380,17 @@ a {
     display: block; /* убирает лишние отступы у img */
 }
 
+.brands {
+    padding: 100px 190px;
+    display: flex;
+    justify-content: space-between; /* Равномерно распределяем логотипы по всей ширине */
+    align-items: center;            /* Выравниваем по вертикали по центру */
+    gap: 120px;                      /* Отступы между логотипами, если они перенесутся */
+    width: 1905px;
+    height: 232px;
+    border-top: 1px solid #E0E0E0;
+    border-bottom: 1px solid #E0E0E0;
+    /* border: 1px solid #E0E0E0;  <- если нужна рамка со всех сторон */
+}
 
 
