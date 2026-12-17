@@ -51,7 +51,7 @@ a {
 
 /* Меню */
 
-.nav-list {
+#nav-list {
     display: flex;
     gap: 40px; /* Расстояние между пунктами меню */
     list-style: none;
@@ -59,14 +59,14 @@ a {
     letter-spacing: 9%;
 }
 
-.nav-list a {
+#nav-list a {
     font-size: 16px;
     font-weight: 300;
     text-transform: uppercase;
     transition: color 0.3s ease;
 }
 
-.nav-list a:hover {
+#nav-list a:hover {
     color: #ff5722; /* Оранжевый при наведении или активности */
 }
 
@@ -392,5 +392,4 @@ a {
     border-bottom: 1px solid #E0E0E0;
     /* border: 1px solid #E0E0E0;  <- если нужна рамка со всех сторон */
 }
-
 
